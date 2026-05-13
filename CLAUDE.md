@@ -1,8 +1,8 @@
-# Claude Code Configuration - Ruflo v3.5
+# Claude Code Configuration - OpenForge v3.7
 
-> **Ruflo v3.6** (2026-04-29) — Stable release with agent federation and comms-first coordination.
+> **OpenForge v3.7** (2026-05-14) — Stable release with agent federation and comms-first coordination.
 > 6,000+ commits, 314 MCP tools, 16 agent roles + custom types, 19 AgentDB controllers, 21 native plugins.
-> Packages: `@claude-flow/cli@3.6.10`, `claude-flow@3.6.10`, `ruflo@3.6.10`
+> Packages: `@openforge/cli@3.7.0`, `openforge@3.7.0`
 
 ## Behavioral Rules (Always Enforced)
 
@@ -38,12 +38,12 @@
 
 | Package | Path | Purpose |
 |---------|------|---------|
-| `@claude-flow/cli` | `v3/@claude-flow/cli/` | CLI entry point (26 commands) |
-| `@claude-flow/codex` | `v3/@claude-flow/codex/` | Dual-mode Claude + Codex collaboration |
-| `@claude-flow/guidance` | `v3/@claude-flow/guidance/` | Governance control plane |
-| `@claude-flow/hooks` | `v3/@claude-flow/hooks/` | 17 hooks + 12 workers |
-| `@claude-flow/memory` | `v3/@claude-flow/memory/` | AgentDB + HNSW search |
-| `@claude-flow/security` | `v3/@claude-flow/security/` | Input validation, CVE remediation |
+| `@openforge/cli` | `v3/@openforge/cli/` | CLI entry point (26 commands) |
+| `@openforge/codex` | `v3/@openforge/codex/` | Dual-mode Claude + Codex collaboration |
+| `@openforge/guidance` | `v3/@openforge/guidance/` | Governance control plane |
+| `@openforge/hooks` | `v3/@openforge/hooks/` | 17 hooks + 12 workers |
+| `@openforge/memory` | `v3/@openforge/memory/` | AgentDB + HNSW search |
+| `@openforge/security` | `v3/@openforge/security/` | Input validation, CVE remediation |
 
 ## Concurrency: 1 MESSAGE = ALL RELATED OPERATIONS
 

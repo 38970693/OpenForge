@@ -1,24 +1,24 @@
 {
-  "name": "@claude-flow/cli",
+  "name": "@openforge/cli",
   "version": "3.7.0-alpha.19",
   "type": "module",
-  "description": "Ruflo CLI - Enterprise AI agent orchestration with 60+ specialized agents, swarm coordination, MCP server, self-learning hooks, and vector memory for Claude Code",
+  "description": "OpenForge CLI - Enterprise AI agent orchestration with 60+ specialized agents, swarm coordination, MCP server, self-learning hooks, and vector memory for Claude Code",
   "main": "dist/src/index.js",
   "types": "dist/src/index.d.ts",
   "sideEffects": false,
   "bin": {
     "cli": "./bin/cli.js",
-    "claude-flow": "./bin/cli.js",
-    "claude-flow-mcp": "./bin/mcp-server.js"
+    "openforge": "./bin/cli.js",
+    "openforge-mcp": "./bin/mcp-server.js"
   },
-  "homepage": "https://github.com/ruvnet/claude-flow#readme",
+  "homepage": "https://github.com/38970693/OpenForge#readme",
   "bugs": {
-    "url": "https://github.com/ruvnet/claude-flow/issues"
+    "url": "https://github.com/38970693/OpenForge/issues"
   },
   "repository": {
     "type": "git",
-    "url": "https://github.com/ruvnet/claude-flow.git",
-    "directory": "v3/@claude-flow/cli"
+    "url": "https://github.com/38970693/OpenForge.git",
+    "directory": "v3/@openforge/cli"
   },
   "keywords": [
     "claude",
@@ -41,9 +41,9 @@
     "enterprise"
   ],
   "author": {
-    "name": "RuvNet",
-    "email": "ruv@ruv.io",
-    "url": "https://ruv.io"
+    "name": "38970693",
+    "email": "38970693@qq.com",
+    "url": "https://github.com/38970693"
   },
   "license": "MIT",
   "exports": {

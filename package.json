@@ -1,20 +1,20 @@
 {
-  "name": "claude-flow",
+  "name": "openforge",
   "version": "3.7.0-alpha.19",
-  "description": "Ruflo - Enterprise AI agent orchestration for Claude Code. Deploy 60+ specialized agents in coordinated swarms with self-learning, fault-tolerant consensus, vector memory, and MCP integration",
+  "description": "OpenForge - Enterprise AI agent orchestration for Claude Code. Deploy 60+ specialized agents in coordinated swarms with self-learning, fault-tolerant consensus, vector memory, and MCP integration",
   "main": "dist/index.js",
   "type": "module",
   "bin": {
-    "claude-flow": "./bin/cli.js"
+    "claude-flow": "./bin/openforge.js"
   },
-  "homepage": "https://github.com/ruvnet/claude-flow#readme",
+  "homepage": "https://github.com/38970693/OpenForge#readme",
   "bugs": {
-    "url": "https://github.com/ruvnet/claude-flow/issues",
+    "url": "https://github.com/38970693/OpenForge/issues",
     "email": "support@ruv.io"
   },
   "funding": {
     "type": "github",
-    "url": "https://github.com/sponsors/ruvnet"
+    "url": "https://github.com/sponsors/38970693"
   },
   "files": [
     "bin/**",
@@ -112,7 +112,7 @@
   },
   "repository": {
     "type": "git",
-    "url": "https://github.com/ruvnet/claude-flow.git"
+    "url": "https://github.com/38970693/OpenForge.git"
   },
   "keywords": [
     "ruvflow",
@@ -150,9 +150,9 @@
     "self-learning"
   ],
   "author": {
-    "name": "RuvNet",
-    "email": "ruv@ruv.io",
-    "url": "https://ruv.io"
+    "name": "38970693",
+    "email": "38970693@qq.com",
+    "url": "https://github.com/38970693"
   },
   "license": "MIT",
   "publishConfig": {
